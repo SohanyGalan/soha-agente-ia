@@ -55,7 +55,7 @@ Proyecto académico de la asignatura de proyectos finales (Ingeniería en Sistem
 - ⚡ **Modo pregunta única** (`-p`) para usarlo desde scripts.
 - 🔐 **Claves en `.env`**, nunca dentro del código.
 - 🧯 **Errores amigables** (clave inválida, límite gratuito, modelo inexistente, sin internet).
-- 🔁 **Resiliente**: si Gemini está saturado (HTTP 503) o limita peticiones (429), reintenta con espera progresiva y cambia solo a un modelo de respaldo (`gemini-3.8-flash` → `gemini-3.5-flash` → `gemini-3.1-flash-lite`) sin perder la conversación.
+- 🔁 **Resiliente**: si Gemini está saturado (HTTP 503) o limita peticiones (429), reintenta con espera progresiva y cambia solo a un modelo de respaldo (`gemini-3.8-flash` → `3.7-flash` → `3.6-flash` → `3.5-flash` → `3.5-flash-lite` → `3.1-flash-lite`), con un tiempo máximo de 30 s por intento sin perder la conversación.
 
 | Herramienta | ¿Qué hace? | Servicio | ¿Necesita clave? |
 |---|---|---|---|
